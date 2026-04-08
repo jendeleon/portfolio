@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jen De Leon - Freight & Logistics Operations Specialist</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8eef8 100%);
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(44, 62, 80, 0.1);
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #34495e;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #3498db;
+        }
+        
+        .cta-btn {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(52, 152, 219, 0.3);
+        }
+        
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero .subtitle {
+            font-size: 20px;
+            color: #34495e;
+            margin-bottom: 24px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero .description {
+            font-size: 16px;
+            color: #555;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .primary-btn {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        .primary-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px rgba(52, 152, 219, 0.4);
+        }
+        
+        .secondary-btn {
+            background: white;
+            color: #3498db;
+            padding: 14px 32px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            border: 2px solid #3498db;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        .secondary-btn:hover {
+            background: #f0f7ff;
+            transform: translateY(-3px);
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+            background: white;
+            margin-top: 60px;
+            border-radius: 12px;
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+        
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #2c3e50;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .service-card {
+            padding: 30px;
+            background: linear-gradient(135deg, #f8fafb 0%, #f1f5f9 100%);
+            border-radius: 10px;
+            border-left: 4px solid #3498db;
+            transition: all 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+            border-left-color: #2980b9;
+        }
+        
+        .service-card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #2c3e50;
+        }
+        
+        .service-card p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+        
+        /* Expertise Section */
+        .expertise {
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .expertise-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .skill-tag {
+            background: white;
+            padding: 16px 20px;
+            border-radius: 8px;
+            font-weight: 500;
+            color: #3498db;
+            border: 1px solid #e0e7ff;
+            transition: all 0.3s;
+        }
+        
+        .skill-tag:hover {
+            background: #e3f2fd;
+            border-color: #3498db;
+        }
+        
+        /* Certification Badge */
+        .certification {
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .certification h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+        
+        .certification p {
+            opacity: 0.9;
+        }
+        
+        /* CTA Section */
+        .final-cta {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            padding: 60px 40px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 60px 0;
+        }
+        
+        .final-cta h2 {
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+        
+        .final-cta p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .final-cta .primary-btn {
+            background: white;
+            color: #3498db;
+            padding: 16px 40px;
+        }
+        
+        .final-cta .primary-btn:hover {
+            background: #f0f7ff;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid rgba(44, 62, 80, 0.1);
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 36px; }
+            .hero .subtitle { font-size: 18px; }
+            .nav-links { gap: 15px; font-size: 14px; }
+            .services-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">Jen De Leon</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <section class="hero">
+            <h1>Freight & Logistics Operations Specialist</h1>
+            <p class="subtitle">Data-driven operations optimization for premium freight logistics clients</p>
+            <p class="description">
+                Combining 5+ years of operations, data management, and marketing expertise with specialized freight logistics training. I help logistics companies streamline operations, optimize workflows, and reduce costs.
+            </p>
+            <div class="hero-buttons">
+                <a href="/cdn-cgi/l/email-protection#98f2fdf6f1f4f1fefdf2f7edeaf6f9f4d8fff5f9f1f4b6fbf7f5" class="primary-btn">Let's Talk</a>
+                <a href="https://www.linkedin.com" class="secondary-btn">LinkedIn Profile</a>
+            </div>
+        </section>
+        
+        <section class="services" id="services">
+            <h2 class="section-title">What I Offer</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Operations Analysis</h3>
+                    <p>Data validation, workflow optimization, and process improvement for freight and logistics operations. Identify inefficiencies and implement sustainable solutions.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Digital Strategy</h3>
+                    <p>Marketing automation, content strategy, and customer engagement systems for logistics companies scaling their brand and client base.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Project Management</h3>
+                    <p>End-to-end coordination of logistics projects with clear communication, timeline tracking, and quality assurance across teams.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="expertise" id="expertise">
+            <h2 class="section-title">Core Competencies</h2>
+            <div class="expertise-list">
+                <div class="skill-tag">Operations Analysis</div>
+                <div class="skill-tag">Data Validation</div>
+                <div class="skill-tag">Workflow Optimization</div>
+                <div class="skill-tag">Project Management</div>
+                <div class="skill-tag">Digital Marketing</div>
+                <div class="skill-tag">Customer Support</div>
+                <div class="skill-tag">Analytics & Reporting</div>
+                <div class="skill-tag">Process Improvement</div>
+            </div>
+            
+            <div class="certification">
+                <h3>📚 Currently Pursuing</h3>
+                <p><strong>Freight Courses 101 Certification</strong> - Advanced logistics and freight management training</p>
+                <p style="font-size: 12px; margin-top: 8px;">Completion: Q2 2026</p>
+            </div>
+        </section>
+        
+        <section class="final-cta" id="contact">
+            <h2>Ready to Optimize Your Operations?</h2>
+            <p>Let's discuss how data-driven strategies can improve your logistics operations and bottom line.</p>
+            <a href="/cdn-cgi/l/email-protection#96fcf3f8fffafff0f3fcf9e3e4f8f7fad6f1fbf7fffab8f5f9fb" class="primary-btn">Email Me Today</a>
+        </section>
+        
+        <footer>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com">LinkedIn Profile</a>
+                <a href="/cdn-cgi/l/email-protection#1a707f747376737c7f70756f68747b765a7d777b737634797577">Email</a>
+                <a href="https://www.freightcourses101.com">Freight 
